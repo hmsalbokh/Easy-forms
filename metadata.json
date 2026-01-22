@@ -1,0 +1,5 @@
+{
+  "name": "Smart Sheet Builder",
+  "description": "A dynamic AI-powered spreadsheet manager that allows controlling table structures and data using natural language, Excel/CSV imports, and advanced data entry forms.",
+  "requestFramePermissions": []
+}
